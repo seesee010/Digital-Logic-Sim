@@ -1,0 +1,111 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "4 BIT ADDER_BUS-TESTIN",
+  "NameLocation": 0,
+  "ChipType": 0,
+  "Size": {
+    "x": 2.6,
+    "y": 0.75
+  },
+  "Colour": {
+    "r": 0.411743343,
+    "g": 0.3418806,
+    "b": 0.1550119,
+    "a": 1
+  },
+  "InputPins":[
+    {
+      "Name":"IN",
+      "ID":277311375,
+      "Position":{
+        "x":-4.53911,
+        "y":-0.18265
+      },
+      "BitCount":4,
+      "Colour":0,
+      "ValueDisplayMode":1
+    },
+    {
+      "Name":"IN",
+      "ID":2012943343,
+      "Position":{
+        "x":-4.54488,
+        "y":-1.17874
+      },
+      "BitCount":4,
+      "Colour":0,
+      "ValueDisplayMode":1
+    }
+  ],
+  "OutputPins":[
+    {
+      "Name":"OUT",
+      "ID":1715731297,
+      "Position":{
+        "x":-0.73086,
+        "y":-0.65616
+      },
+      "BitCount":4,
+      "Colour":0,
+      "ValueDisplayMode":1
+    }
+  ],
+  "SubChips":[
+    {
+      "Name":"4 BIT ADDER-BUS",
+      "ID":1153110036,
+      "Label":"",
+      "Position":{
+        "x":-2.6275,
+        "y":-0.6875
+      },
+      "OutputPinColourInfo":[{"PinColour":0,"PinID":754589388}],
+      "InternalData":null
+    }
+  ],
+  "Wires":[
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":277311375
+      },
+      "TargetPinAddress":{
+        "PinID":414446625,
+        "PinOwnerID":1153110036
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":2012943343
+      },
+      "TargetPinAddress":{
+        "PinID":1807891821,
+        "PinOwnerID":1153110036
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":754589388,
+        "PinOwnerID":1153110036
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":1715731297
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    }
+  ],
+  "Displays": null
+}
